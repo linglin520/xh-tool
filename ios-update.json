@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "platform": "ios",
   "bundleId": "io.github.linglin.xhtool",
-  "versionName": "0.2.34",
-  "versionCode": 44,
-  "releaseNotes": "人机验证、密码重置和 osu! 授权使用深圳入口。"
+  "versionName": "0.2.35",
+  "versionCode": 45,
+  "releaseNotes": "版本号与安卓版同步。"
 }
