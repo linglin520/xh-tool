@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "platform": "ios",
   "bundleId": "io.github.linglin.xhtool",
-  "versionName": "0.2.36",
-  "versionCode": 46,
-  "releaseNotes": "B100 新增鳕烩冷链与红线婚介所两款主题，可在导出时选择。"
+  "versionName": "0.2.37",
+  "versionCode": 47,
+  "releaseNotes": "B100 导出新增 CiRCLE PLUS 和 PRiSM PLUS 主题，可在导出页切换。"
 }
