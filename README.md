@@ -1,10 +1,10 @@
 # xh Tool
 
-## 最新版本 0.2.35
+## 最新版本 0.2.36
 
-- 手机曲库点歌和返回时，曲绘随页面展开、收回。宽屏支持曲库与详情并排浏览，成绩、工具箱和白金档案也会随窗口调整布局。
+- B100 新增鳕烩冷链与红线婚介所两款主题，可在导出时选择。
 
-[下载 Android 0.2.35](https://github.com/linglin520/xh-tool/releases/tag/v0.2.35)
+[下载 Android 0.2.36](https://github.com/linglin520/xh-tool/releases/tag/v0.2.36)
 
 xh Tool 是面向 PC 音游玩家的免费原生 Android 手机工具，目前支持 **DJMAX RESPECT V**、**osu!** 和 **白金档案（PLATiNA :: LAB）**，提供资讯、曲库、成绩查询与分享等功能。需要 Android 8.0 及以上。
 
@@ -204,7 +204,7 @@ xh Tool 与原 DJMAX Tool 独立安装，不覆盖旧应用。若曾安装使用
 
 
 
-## 0.2.35
+## 0.2.36
 
 - 手机曲库点歌和返回时，曲绘随页面展开、收回。宽屏支持曲库与详情并排浏览，成绩、工具箱和白金档案也会随窗口调整布局。
 
@@ -1392,7 +1392,7 @@ xh Tool 是玩家工具，与游戏官方没有隶属关系。问题可通过 [G
 
 
 
-[官网](https://tool.xh0721.cn/#download)提供最新版Android APK和iOS 0.2.35 未签名 IPA，可直接下载；iOS需自行签名安装。
+[官网](https://tool.xh0721.cn/#download)提供最新版Android APK和iOS 0.2.36 未签名 IPA，可直接下载；iOS需自行签名安装。
 
 
 
@@ -1408,7 +1408,7 @@ xh Tool 是玩家工具，与游戏官方没有隶属关系。问题可通过 [G
 
 
 
-[官网下载 iOS 0.2.35（构建 45）](https://tool.xh0721.cn/#download)。IPA 需要自行签名，官网同时提供安装说明与 SHA256 摘要。
+[官网下载 iOS 0.2.36（构建 45）](https://tool.xh0721.cn/#download)。IPA 需要自行签名，官网同时提供安装说明与 SHA256 摘要。
 
 
 
