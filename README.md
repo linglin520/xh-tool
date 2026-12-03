@@ -1,10 +1,10 @@
 # xh Tool
 
-## 最新版本 0.2.39
+## 最新版本 0.2.40
 
-- 修复 CiRCLE PLUS 与 PRiSM PLUS 高清图片生成，更新成绩卡、原版评级与星级样式。高清图保持 1400 × 2740。
+- CiRCLE PLUS 和 PRiSM PLUS 的达成率下移，和曲名分隔线留出间距。高清导出保持 1400 × 2740。
 
-[下载 Android 0.2.39](https://github.com/linglin520/xh-tool/releases/tag/v0.2.39) · [下载 iOS 0.2.39](https://tool.xh0721.cn/#download)
+[下载 Android 0.2.40](https://github.com/linglin520/xh-tool/releases/tag/v0.2.40) · [下载 iOS 0.2.40](https://tool.xh0721.cn/#download)
 
 xh Tool 是面向 PC 音游玩家的免费原生 Android 手机工具，目前支持 **DJMAX RESPECT V**、**osu!** 和 **白金档案（PLATiNA :: LAB）**，提供资讯、曲库、成绩查询与分享等功能。需要 Android 8.0 及以上。
 
@@ -203,6 +203,10 @@ xh Tool 与原 DJMAX Tool 独立安装，不覆盖旧应用。若曾安装使用
 需要 Android 8.0 及以上，可覆盖同签名旧版并保留资料。
 
 
+
+## 0.2.40
+
+- CiRCLE PLUS 和 PRiSM PLUS 的达成率下移，和曲名分隔线留出间距。高清导出保持 1400 × 2740。
 
 ## 0.2.39
 
@@ -1404,7 +1408,7 @@ xh Tool 是玩家工具，与游戏官方没有隶属关系。问题可通过 [G
 
 
 
-[官网](https://tool.xh0721.cn/#download)提供最新版Android APK和iOS 0.2.39 未签名 IPA，可直接下载；iOS需自行签名安装。
+[官网](https://tool.xh0721.cn/#download)提供最新版Android APK和iOS 0.2.40 未签名 IPA，可直接下载；iOS需自行签名安装。
 
 
 
@@ -1420,7 +1424,7 @@ xh Tool 是玩家工具，与游戏官方没有隶属关系。问题可通过 [G
 
 
 
-[官网下载 iOS 0.2.39（构建 49）](https://tool.xh0721.cn/#download)。IPA 需要自行签名，官网同时提供安装说明与 SHA256 摘要。
+[官网下载 iOS 0.2.40（构建 50）](https://tool.xh0721.cn/#download)。IPA 需要自行签名，官网同时提供安装说明与 SHA256 摘要。
 
 
 

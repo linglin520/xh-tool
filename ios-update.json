@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "platform": "ios",
   "bundleId": "io.github.linglin.xhtool",
-  "versionName": "0.2.39",
-  "versionCode": 49,
-  "releaseNotes": "修复 CiRCLE PLUS 与 PRiSM PLUS 的 B100 高清导出。两款主题使用新版成绩卡、普通星分档和 SC 紧凑叠星。高清档保留 1400 × 2740。"
+  "versionName": "0.2.40",
+  "versionCode": 50,
+  "releaseNotes": "调整 CiRCLE PLUS 和 PRiSM PLUS 的达成率位置，留出曲名下分隔线的间距。高清导出保留 1400 × 2740。"
 }
