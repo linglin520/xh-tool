@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "platform": "ios",
   "bundleId": "io.github.linglin.xhtool",
-  "versionName": "0.2.40",
-  "versionCode": 50,
-  "releaseNotes": "调整 CiRCLE PLUS 和 PRiSM PLUS 的达成率位置，留出曲名下分隔线的间距。高清导出保留 1400 × 2740。"
+  "versionName": "0.2.41",
+  "versionCode": 51,
+  "releaseNotes": "DJMAX CLEAR PASS 更新到第 21 赛季。Android 和 iOS 从鳕烩查分器联网刷新季票，离线沿用最近一次加载的资料。"
 }
