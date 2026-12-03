@@ -1,10 +1,10 @@
 # xh Tool
 
-## 最新版本 0.2.37
+## 最新版本 0.2.38
 
-- DJMAX B100 新增 CiRCLE PLUS 和 PRiSM PLUS 两款主题。安卓从左上角打开「我的」，在外观设置里可切回底栏。
+- 安卓修复侧栏收起后残留的问题，普通页面恢复 0.2.36 跟手缩放的返回动画。
 
-[下载 Android 0.2.37](https://github.com/linglin520/xh-tool/releases/tag/v0.2.37)
+[下载 Android 0.2.38](https://github.com/linglin520/xh-tool/releases/tag/v0.2.38)
 
 xh Tool 是面向 PC 音游玩家的免费原生 Android 手机工具，目前支持 **DJMAX RESPECT V**、**osu!** 和 **白金档案（PLATiNA :: LAB）**，提供资讯、曲库、成绩查询与分享等功能。需要 Android 8.0 及以上。
 
@@ -203,6 +203,10 @@ xh Tool 与原 DJMAX Tool 独立安装，不覆盖旧应用。若曾安装使用
 需要 Android 8.0 及以上，可覆盖同签名旧版并保留资料。
 
 
+
+## 0.2.38
+
+安卓侧栏完整收起，其他页面恢复原预测性返回动画。
 
 ## 0.2.37
 
