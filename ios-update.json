@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "platform": "ios",
   "bundleId": "io.github.linglin.xhtool",
-  "versionName": "0.2.37",
-  "versionCode": 47,
-  "releaseNotes": "B100 导出新增 CiRCLE PLUS 和 PRiSM PLUS 主题，可在导出页切换。"
+  "versionName": "0.2.39",
+  "versionCode": 49,
+  "releaseNotes": "修复 CiRCLE PLUS 与 PRiSM PLUS 的 B100 高清导出。两款主题使用新版成绩卡、普通星分档和 SC 紧凑叠星。高清档保留 1400 × 2740。"
 }
