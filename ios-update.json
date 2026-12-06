@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "platform": "ios",
   "bundleId": "io.github.linglin.xhtool",
-  "versionName": "0.2.41",
-  "versionCode": 51,
-  "releaseNotes": "DJMAX CLEAR PASS 更新到第 21 赛季。Android 和 iOS 从鳕烩查分器联网刷新季票，离线沿用最近一次加载的资料。"
+  "versionName": "0.2.42",
+  "versionCode": 52,
+  "releaseNotes": "DJMAX 工具箱新增 DJP 估分。输入谱面等级和准确率即可查看单曲 DJP。读取当前键位的本人成绩后，还能分别看到 B70 和 N30 的预计增分。"
 }

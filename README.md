@@ -1,10 +1,10 @@
 # xh Tool
 
-## 最新版本 0.2.41
+## 最新版本 0.2.42
 
-- DJMAX CLEAR PASS 更新到第 21 赛季。Android 和 iOS 从鳕烩查分器联网刷新季票，离线沿用最近一次加载的资料。
+- DJMAX 工具箱新增 DJP 估分。输入谱面等级和准确率即可查看单曲 DJP。读取当前键位的本人成绩后，还能分别看到 B70 和 N30 的预计增分。
 
-[下载 Android 0.2.41](https://github.com/linglin520/xh-tool/releases/tag/v0.2.41) · [下载 iOS 0.2.41](https://tool.xh0721.cn/#download)
+[下载 Android 0.2.42](https://github.com/linglin520/xh-tool/releases/tag/v0.2.42) · [下载 iOS 0.2.42](https://tool.xh0721.cn/#download)
 
 xh Tool 是面向 PC 音游玩家的免费原生 Android 手机工具，目前支持 **DJMAX RESPECT V**、**osu!** 和 **白金档案（PLATiNA :: LAB）**，提供资讯、曲库、成绩查询与分享等功能。需要 Android 8.0 及以上。
 
