@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "platform": "ios",
   "bundleId": "io.github.linglin.xhtool",
-  "versionName": "0.2.42",
-  "versionCode": 52,
-  "releaseNotes": "DJMAX 工具箱新增 DJP 估分。输入谱面等级和准确率即可查看单曲 DJP。读取当前键位的本人成绩后，还能分别看到 B70 和 N30 的预计增分。"
+  "versionName": "0.2.43",
+  "versionCode": 53,
+  "releaseNotes": "DJMAX 曲库在打开应用时自动同步。新曲和曲包有变化才下载。修复按「新→旧」排序时《Code:Limette》没有排到前面的问题。"
 }
