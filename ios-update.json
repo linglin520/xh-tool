@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "platform": "ios",
   "bundleId": "io.github.linglin.xhtool",
-  "versionName": "0.2.43",
-  "versionCode": 53,
-  "releaseNotes": "DJMAX 曲库在打开应用时自动同步。新曲和曲包有变化才下载。修复按「新→旧」排序时《Code:Limette》没有排到前面的问题。"
+  "versionName": "0.2.44",
+  "versionCode": 54,
+  "releaseNotes": "DJMAX 成绩页支持导出四键位 CSV，可导入鳕烩查分器。更新玩家能力图的谱面特征资料。"
 }
