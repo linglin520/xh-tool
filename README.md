@@ -1,10 +1,10 @@
 # xh Tool
 
-## 最新版本 0.2.46
+## 最新版本 0.2.47
 
-- DJMAX 首页可直达最近待练和新歌。曲库空结果可单独放宽筛选，歌曲详情可对照四个键位的成绩。待练可分组、设目标准确率和查看完成状态。iOS 登录后可选择只读查询自己的鳕烩成绩。
+- DJMAX 成绩页新增「截图录分」，在鳕烩查分器选择截图，核对识别结果后再导入。Android 安装包已无损压缩，保留完整字体和曲绘。
 
-[下载 Android 0.2.46](https://github.com/linglin520/xh-tool/releases/tag/v0.2.46) · [下载 iOS 0.2.46](https://tool.xh0721.cn/#download)
+[下载 Android 0.2.47](https://github.com/linglin520/xh-tool/releases/tag/v0.2.47) · [下载 iOS 0.2.47](https://tool.xh0721.cn/#download)
 
 xh Tool 是面向 PC 音游玩家的免费手机工具，目前支持 **DJMAX RESPECT V**、**osu!** 和 **白金档案（PLATiNA :: LAB）**，提供资讯、曲库、成绩查询与分享等功能。需要 Android 8.0 及以上，或 iOS、iPadOS 18.0 及以上。
 
