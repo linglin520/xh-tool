@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "platform": "ios",
   "bundleId": "io.github.linglin.xhtool",
-  "versionName": "0.2.44",
-  "versionCode": 54,
-  "releaseNotes": "DJMAX 成绩页支持导出四键位 CSV，可导入鳕烩查分器。更新玩家能力图的谱面特征资料。"
+  "versionName": "0.2.45",
+  "versionCode": 55,
+  "releaseNotes": "DJMAX 曲库搜索和成绩读取更快。修复清空搜索后列表跳动、部分歌曲编号未同步的问题。网络异常时保留上次成绩，恢复后可重试。"
 }

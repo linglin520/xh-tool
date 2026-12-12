@@ -1,10 +1,10 @@
 # xh Tool
 
-## 最新版本 0.2.44
+## 最新版本 0.2.45
 
-- DJMAX 成绩页支持导出四键位 CSV，可导入鳕烩查分器。更新玩家能力图的谱面特征资料。
+- DJMAX 曲库搜索和成绩读取更快。修复清空搜索后列表跳动、部分歌曲编号未同步的问题。网络异常时保留上次成绩，恢复后可重试。
 
-[下载 Android 0.2.44](https://github.com/linglin520/xh-tool/releases/tag/v0.2.44) · [下载 iOS 0.2.44](https://tool.xh0721.cn/#download)
+[下载 Android 0.2.45](https://github.com/linglin520/xh-tool/releases/tag/v0.2.45) · [下载 iOS 0.2.45](https://tool.xh0721.cn/#download)
 
 xh Tool 是面向 PC 音游玩家的免费原生 Android 手机工具，目前支持 **DJMAX RESPECT V**、**osu!** 和 **白金档案（PLATiNA :: LAB）**，提供资讯、曲库、成绩查询与分享等功能。需要 Android 8.0 及以上。
 
