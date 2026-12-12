@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "platform": "ios",
   "bundleId": "io.github.linglin.xhtool",
-  "versionName": "0.2.46",
-  "versionCode": 56,
-  "releaseNotes": "DJMAX 首页可直达最近待练和新歌。曲库空结果可单独放宽筛选，歌曲详情可对照四个键位的成绩。待练可分组、设目标准确率和查看完成状态。iOS 登录后可选择只读查询自己的鳕烩成绩。"
+  "versionName": "0.2.47",
+  "versionCode": 57,
+  "releaseNotes": "DJMAX 成绩页新增「截图录分」，在鳕烩查分器选择截图，核对识别结果后再导入。Android 安装包已无损压缩，保留完整字体和曲绘。"
 }
