@@ -6,7 +6,7 @@
 
 [下载 Android 0.2.46](https://github.com/linglin520/xh-tool/releases/tag/v0.2.46) · [下载 iOS 0.2.46](https://tool.xh0721.cn/#download)
 
-xh Tool 是面向 PC 音游玩家的免费原生 Android 手机工具，目前支持 **DJMAX RESPECT V**、**osu!** 和 **白金档案（PLATiNA :: LAB）**，提供资讯、曲库、成绩查询与分享等功能。需要 Android 8.0 及以上。
+xh Tool 是面向 PC 音游玩家的免费手机工具，目前支持 **DJMAX RESPECT V**、**osu!** 和 **白金档案（PLATiNA :: LAB）**，提供资讯、曲库、成绩查询与分享等功能。需要 Android 8.0 及以上，或 iOS、iPadOS 18.0 及以上。
 
 
 
@@ -56,7 +56,8 @@ xh Tool 是面向 PC 音游玩家的免费原生 Android 手机工具，目前�
 
 - 使用 V-ARCHIVE 昵称或查询 Token 查看 4B / 5B / 6B / 8B 成绩、B70 / B30 / S10、DJ CLASS、Tier、统计、成长记录与吃分推荐。
 
-- 登录 xh Tool 后，可在“我的”的绑定设置中选择鳕烩查分器数据；切换后，DJMAX 成绩、统计和分享图统一使用所选来源，V-ARCHIVE 继续可用。
+- Android 登录后，可在“我的 → 查分玩家”选择鳕烩查分器。DJMAX 成绩、统计和分享图统一使用所选来源，V-ARCHIVE 原配置保留。
+- iOS 登录后，在 DJMAX 成绩页选择“鳕烩查分器”并允许读取，即可查看自己的成绩。读取结果仅在本次登录期间使用。B100 导出和历史记录仍使用 V-ARCHIVE。
 
 
 
@@ -1412,7 +1413,7 @@ xh Tool 是玩家工具，与游戏官方没有隶属关系。问题可通过 [G
 
 
 
-[官网](https://tool.xh0721.cn/#download)提供最新版Android APK和iOS 0.2.41 未签名 IPA，可直接下载；iOS需自行签名安装。
+[官网](https://tool.xh0721.cn/#download)提供最新版 Android APK 和未签名的 iOS、iPadOS 安装包。
 
 
 
@@ -1428,7 +1429,7 @@ xh Tool 是玩家工具，与游戏官方没有隶属关系。问题可通过 [G
 
 
 
-[官网下载 iOS 0.2.41（构建 51）](https://tool.xh0721.cn/#download)。IPA 需要自行签名，官网同时提供安装说明与 SHA256 摘要。
+[官网下载最新版 iOS 安装包](https://tool.xh0721.cn/#download)。IPA 需要自行签名，官网同时提供安装说明与 SHA256 摘要。
 
 
 
