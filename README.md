@@ -1,10 +1,10 @@
 # xh Tool
 
-## 最新版本 0.2.47
+## 最新版本 0.2.49
 
-- DJMAX 成绩页新增「截图录分」，在鳕烩查分器选择截图，核对识别结果后再导入。Android 安装包已无损压缩，保留完整字体和曲绘。
+- 修复 DJMAX「吃分推荐」显示涨分记录时可能闪退的问题，保留已有成绩和推荐历史。B100 的 V STAGE 1 曲包标志改用粉白冰蓝渐变，修复四角星显示为方框的问题。
 
-[下载 Android 0.2.47](https://github.com/linglin520/xh-tool/releases/tag/v0.2.47) · [下载 iOS 0.2.47](https://tool.xh0721.cn/#download)
+[下载 Android 0.2.49](https://github.com/linglin520/xh-tool/releases/tag/v0.2.49) · [下载 iOS 0.2.49](https://tool.xh0721.cn/#download)
 
 xh Tool 是面向 PC 音游玩家的免费手机工具，目前支持 **DJMAX RESPECT V**、**osu!** 和 **白金档案（PLATiNA :: LAB）**，提供资讯、曲库、成绩查询与分享等功能。需要 Android 8.0 及以上，或 iOS、iPadOS 18.0 及以上。
 
