@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "platform": "ios",
   "bundleId": "io.github.linglin.xhtool",
-  "versionName": "0.2.47",
-  "versionCode": 57,
-  "releaseNotes": "DJMAX 成绩页新增「截图录分」，在鳕烩查分器选择截图，核对识别结果后再导入。Android 安装包已无损压缩，保留完整字体和曲绘。"
+  "versionName": "0.2.49",
+  "versionCode": 59,
+  "releaseNotes": "修复 DJMAX「吃分推荐」显示涨分记录时可能闪退的问题，保留已有成绩和推荐历史。B100 的 V STAGE 1 曲包标志改用粉白冰蓝渐变，修复四角星显示为方框的问题。"
 }
