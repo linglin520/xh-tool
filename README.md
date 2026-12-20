@@ -1,10 +1,10 @@
 # xh Tool
 
-## Android 0.2.50 · iOS 0.2.49
+## Android 0.2.51 · iOS 0.2.49
 
-- Android 修复 DJMAX 单曲详情已有成绩却显示「暂无记录」的问题。满分和普通成绩都会按当前歌曲、键位和难度显示，无需重新录分。
+- Android DJMAX 单曲详情现从鳕烩查分器同步 BPM 和时长，变速曲会显示 BPM 范围。离线时也能查看上次同步的资料。
 
-[下载 Android 0.2.50](https://github.com/linglin520/xh-tool/releases/tag/v0.2.50) · [下载 iOS 0.2.49](https://tool.xh0721.cn/#download)
+[下载 Android 0.2.51](https://github.com/linglin520/xh-tool/releases/tag/v0.2.51) · [下载 iOS 0.2.49](https://tool.xh0721.cn/#download)
 
 xh Tool 是面向 PC 音游玩家的免费手机工具，目前支持 **DJMAX RESPECT V**、**osu!** 和 **白金档案（PLATiNA :: LAB）**，提供资讯、曲库、成绩查询与分享等功能。需要 Android 8.0 及以上，或 iOS、iPadOS 18.0 及以上。
 
