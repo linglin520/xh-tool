@@ -1,10 +1,11 @@
 # xh Tool
 
-## Android 0.2.53 · iOS 0.2.53
+## Android 0.3.0 · iOS 0.2.53
 
-- DJMAX 吃分推荐同时显示稳加和冲分。当前来源暂无成绩、预计能明显涨分的谱面也会入选。每张谱面都能看到目标准确率和预计净增 DJP。
+- Android 0.3.0 更新了曲库和成绩页面。DJMAX 新增 B100 分群样式，osu! 集中管理成绩筛选，白金档案可以在同一页切换难度。
+- 新版引导可以选择主题色和应用图标，资讯大图可以保存到手机。iOS 保留 0.2.53。
 
-[下载 Android 0.2.53](https://github.com/linglin520/xh-tool/releases/tag/v0.2.53) · [下载 iOS 0.2.53](https://tool.xh0721.cn/#download)
+[下载 Android 0.3.0](https://github.com/linglin520/xh-tool/releases/tag/v0.3.0) · [下载 iOS 0.2.53](https://tool.xh0721.cn/#download)
 
 xh Tool 是面向 PC 音游玩家的免费手机工具，目前支持 **DJMAX RESPECT V**、**osu!** 和 **白金档案（PLATiNA :: LAB）**，提供资讯、曲库、成绩查询与分享等功能。需要 Android 8.0 及以上，或 iOS、iPadOS 18.0 及以上。
 
