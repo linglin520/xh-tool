@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "platform": "ios",
   "bundleId": "io.github.linglin.xhtool",
-  "versionName": "0.2.53",
-  "versionCode": 63,
-  "releaseNotes": "DJMAX 吃分推荐同时显示稳加和冲分。当前来源暂无成绩、预计能明显涨分的谱面也会入选。每张谱面都能看到目标准确率和预计净增 DJP。"
+  "versionName": "0.3.1",
+  "versionCode": 78,
+  "releaseNotes": "修复部分设备首次打开时直接退出的问题。读取本机资料失败时可以重试。DJMAX 曲库「拟合定数」在曲绘下方显示达成率，曲包支持搜索，B100 新增分群样式。点按 osu! 成长趋势图可查看数值。更新请沿用原应用标识和签名账号。"
 }
