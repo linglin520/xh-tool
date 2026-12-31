@@ -1,7 +1,8 @@
 # xh Tool
 
-## Android 0.3.5 · iOS 0.3.1
+## Android 0.3.6 · iOS 0.3.1
 
+- DJMAX 的「好玩程度」和「谱面标签」一起切换，打开乐曲时先显示上次的评分，有变化才更新。
 - DJMAX 和白金档案的标签随键位和难度切换，支持 +1 和申请新标签。标签与评分会自动更新，离线也能查看上次的数据。
 - 账号中心支持同步头像、切换 QQ 头像和申请改名。打开外部链接前会先询问是否前往。
 - DJMAX 乐曲详情只显示实际使用的查分器，模拟成绩标明「理论值演示」。
@@ -9,7 +10,7 @@
 - 点按 osu! 成长趋势图可查看当天数值。Android 版白金档案优化了小屏布局，站内信长按可复制。
 - iPhone 和 iPad 修复了部分设备首次打开时直接退出的问题。遇到本机资料暂时不可用，可以解锁设备后重试。
 
-[下载 Android 0.3.5](https://github.com/linglin520/xh-tool/releases/tag/v0.3.5) · [下载 iOS 0.3.1](https://tool.xh0721.cn/#download)
+[下载 Android 0.3.6](https://github.com/linglin520/xh-tool/releases/tag/v0.3.6) · [下载 iOS 0.3.1](https://tool.xh0721.cn/#download)
 
 xh Tool 是面向 PC 音游玩家的免费手机工具，支持 **DJMAX RESPECT V** 和 **osu!**，Android 版还支持 **白金档案（PLATiNA :: LAB）**，提供资讯、曲库、成绩查询与分享等功能。需要 Android 8.0 及以上，或 iOS、iPadOS 18.0 及以上。
 
