@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "platform": "ios",
   "bundleId": "io.github.linglin.xhtool",
-  "versionName": "0.3.1",
-  "versionCode": 78,
-  "releaseNotes": "修复部分设备首次打开时直接退出的问题。读取本机资料失败时可以重试。DJMAX 曲库「拟合定数」在曲绘下方显示达成率，曲包支持搜索，B100 新增分群样式。点按 osu! 成长趋势图可查看数值。更新请沿用原应用标识和签名账号。"
+  "versionName": "0.3.9",
+  "versionCode": 89,
+  "releaseNotes": "新增手写欢迎页和主题选择。iPad 宽屏支持 DJMAX 分栏，左边选歌，右边看详情。评分和标签随谱面切换，断网也能看上次的记录。新增资讯、日历、工具搜索和常用工具，支持设置头像和申请改名。更新请沿用原签名账号与应用标识。"
 }

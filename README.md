@@ -1,6 +1,6 @@
 # xh Tool
 
-## Android 0.3.9 · iOS 0.3.1
+## Android 0.3.9 · iOS 0.3.9
 
 - 连续切换栏目时减少重影。从更新提示进入「关于」会自动滑到「下载更新」。手机常规页面保持竖屏，手动横屏、平板、折叠屏和多窗口保留旋转。
 - DJMAX 平板版支持左右分栏查看成绩和个人设置。首页切到收藏时保持当前位置。
@@ -13,9 +13,9 @@
 - DJMAX 乐曲详情只显示实际使用的查分器，模拟成绩标明「理论值演示」。
 - DJMAX 曲库的「按等级」改为「拟合定数」，曲绘下方直接显示达成率。查看乐曲和成绩详情时，底栏会自动收起。
 - 点按 osu! 成长趋势图可查看当天数值。Android 版白金档案优化了小屏布局，站内信长按可复制。
-- iPhone 和 iPad 修复了部分设备首次打开时直接退出的问题。遇到本机资料暂时不可用，可以解锁设备后重试。
+- iPhone 和 iPad 换上新版引导，支持选择外观与主题色。iPad 宽屏下可在左侧选歌，右侧查看详情。谱面评分和标签在同一张卡里随键位切换，常用弹窗居中显示。
 
-[下载 Android 0.3.9](https://github.com/linglin520/xh-tool/releases/tag/v0.3.9) · [下载 iOS 0.3.1](https://tool.xh0721.cn/#download)
+[下载 Android 0.3.9](https://github.com/linglin520/xh-tool/releases/tag/v0.3.9) · [下载 iOS 0.3.9](https://tool.xh0721.cn/#download)
 
 xh Tool 是面向 PC 音游玩家的免费手机工具，支持 **DJMAX RESPECT V** 和 **osu!**，Android 版还支持 **白金档案（PLATiNA :: LAB）**，提供资讯、曲库、成绩查询与分享等功能。需要 Android 8.0 及以上，或 iOS、iPadOS 18.0 及以上。
 
@@ -25,7 +25,7 @@ xh Tool 是面向 PC 音游玩家的免费手机工具，支持 **DJMAX RESPECT 
 
 - [GitHub 下载](https://github.com/linglin520/xh-tool/releases/latest)
 
-Android 用户下载 APK，可用 `SHA256SUMS.txt` 校验。iPhone 和 iPad 用户下载未签名 IPA，签名前可用 `IOS-SHA256SUMS.txt` 校验。安装与更新请参见 [iOS 说明](https://tool.xh0721.cn/downloads/0.3.1/IOS-INSTALL.md)。
+Android 用户下载 APK，可用 `SHA256SUMS.txt` 校验。iPhone 和 iPad 用户下载未签名 IPA，签名前可用 `IOS-SHA256SUMS.txt` 校验。安装与更新请参见 [iOS 说明](https://tool.xh0721.cn/downloads/0.3.9/IOS-INSTALL.md)。
 
 ## 功能
 
@@ -444,7 +444,7 @@ xh Tool 是玩家工具，与游戏官方没有隶属关系。问题可通过 [G
 
 ## iOS 下载
 
-[下载 iOS 0.3.1 未签名 IPA](https://tool.xh0721.cn/#download) · [安装与启动说明](https://tool.xh0721.cn/downloads/0.3.1/IOS-INSTALL.md)。覆盖安装请沿用原应用标识和签名账号。
+[下载 iOS 0.3.9 未签名 IPA](https://tool.xh0721.cn/#download) · [安装与启动说明](https://tool.xh0721.cn/downloads/0.3.9/IOS-INSTALL.md)。覆盖安装请沿用原应用标识和签名账号。
 
 Android 用户继续选择原 APK，应用内更新入口保持。
 
