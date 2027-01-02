@@ -1,23 +1,13 @@
 # xh Tool
 
-## Android 0.3.9 · iOS 0.3.9
+xh Tool 是一款免费的音游工具，可在 Android 手机与平板、iPhone 和 iPad 上查找谱面、查询成绩、分享成绩图。支持 **DJMAX RESPECT V**、**osu!** 和 **白金档案（PLATiNA :: LAB）**。
 
-- 连续切换栏目时减少重影。从更新提示进入「关于」会自动滑到「下载更新」。手机常规页面保持竖屏，手动横屏、平板、折叠屏和多窗口保留旋转。
-- DJMAX 平板版支持左右分栏查看成绩和个人设置。首页切到收藏时保持当前位置。
-- 曲库筛选按钮显示已选条件，拟合定数的难度统一在筛选里选。
-- 修复 DJMAX 和白金档案的谱面标签有时无法 +1、选好预设后仍无法提交申请的问题。
-- DJMAX 成绩页保留 B100 和吃分推荐两个栏目，DJP 排序方向更清楚。截图录分仍可在鳕烩查分器使用。
-- DJMAX 的「好玩程度」和「谱面标签」一起切换，打开乐曲时先显示上次的评分，有变化才更新。
-- DJMAX 和白金档案的标签随键位和难度切换，支持 +1 和申请新标签。标签与评分会自动更新，离线也能查看上次的数据。
-- 账号中心支持同步头像、切换 QQ 头像和申请改名。打开外部链接前会先询问是否前往。
-- DJMAX 乐曲详情只显示实际使用的查分器，模拟成绩标明「理论值演示」。
-- DJMAX 曲库的「按等级」改为「拟合定数」，曲绘下方直接显示达成率。查看乐曲和成绩详情时，底栏会自动收起。
-- 点按 osu! 成长趋势图可查看当天数值。Android 版白金档案优化了小屏布局，站内信长按可复制。
-- iPhone 和 iPad 换上新版引导，支持选择外观与主题色。iPad 宽屏下可在左侧选歌，右侧查看详情。谱面评分和标签在同一张卡里随键位切换，常用弹窗居中显示。
+## Android · iOS 0.3.10
 
-[下载 Android 0.3.9](https://github.com/linglin520/xh-tool/releases/tag/v0.3.9) · [下载 iOS 0.3.9](https://tool.xh0721.cn/#download)
-
-xh Tool 是面向 PC 音游玩家的免费手机工具，支持 **DJMAX RESPECT V** 和 **osu!**，Android 版还支持 **白金档案（PLATiNA :: LAB）**，提供资讯、曲库、成绩查询与分享等功能。需要 Android 8.0 及以上，或 iOS、iPadOS 18.0 及以上。
+- iPhone 和 iPad 新增白金档案，可浏览曲库、使用工具，绑定后查询本人成绩。
+- DJMAX 键位切换时突出当前选择，难度卡以同色描边标记所选谱面。好玩程度和谱面标签放在同一张卡里。
+- 平板上的评分与标签面板居中打开。iPhone 搜索时，键盘上方只移动搜索框，曲库保留原位。
+- Android 深色模式改用中性深灰。更新下载进度可在通知栏查看，曲包降价提醒可自行开启。
 
 ## 下载
 
@@ -25,14 +15,15 @@ xh Tool 是面向 PC 音游玩家的免费手机工具，支持 **DJMAX RESPECT 
 
 - [GitHub 下载](https://github.com/linglin520/xh-tool/releases/latest)
 
-Android 用户下载 APK，可用 `SHA256SUMS.txt` 校验。iPhone 和 iPad 用户下载未签名 IPA，签名前可用 `IOS-SHA256SUMS.txt` 校验。安装与更新请参见 [iOS 说明](https://tool.xh0721.cn/downloads/0.3.9/IOS-INSTALL.md)。
+Android 8.0 及以上的 ARM 设备可下载 APK，可用 `SHA256SUMS.txt` 校验。iOS 和 iPadOS 18.0 及以上可下载未签名 IPA，签名前可用 `IOS-SHA256SUMS.txt` 校验。安装与更新请参见 [iOS 说明](https://tool.xh0721.cn/downloads/0.3.10/IOS-INSTALL.md)。
 
 ## 功能
 
 - 使用 V-ARCHIVE 昵称或查询 Token 查看 4B / 5B / 6B / 8B 成绩、B70 / B30 / S10、DJ CLASS、Tier、统计、成长记录与吃分推荐。
 
 - Android 登录后，可在“我的 → 查分玩家”选择鳕烩查分器。DJMAX 成绩、统计和分享图统一使用所选来源，V-ARCHIVE 原配置保留。
-- iOS 登录后，在 DJMAX 成绩页选择“鳕烩查分器”并允许读取，即可查看自己的成绩。读取结果仅在本次登录期间使用。B100 导出和历史记录仍使用 V-ARCHIVE。
+- iPhone 和 iPad 可在 DJMAX 成绩页选择鳕烩查分器，登录后按提示授权读取。
+- 白金档案支持游客浏览公开曲库和使用本地工具。查询本人成绩请先登录 xh Tool，并绑定机器人已有的游戏账号。
 
 - 浏览曲库、曲包和等级，搜索、筛选、收藏，查看谱面详情与雷达。
 
@@ -444,7 +435,7 @@ xh Tool 是玩家工具，与游戏官方没有隶属关系。问题可通过 [G
 
 ## iOS 下载
 
-[下载 iOS 0.3.9 未签名 IPA](https://tool.xh0721.cn/#download) · [安装与启动说明](https://tool.xh0721.cn/downloads/0.3.9/IOS-INSTALL.md)。覆盖安装请沿用原应用标识和签名账号。
+[下载 iOS 0.3.10 未签名 IPA](https://tool.xh0721.cn/#download) · [安装与启动说明](https://tool.xh0721.cn/downloads/0.3.10/IOS-INSTALL.md)。覆盖安装请沿用原应用标识和签名账号。
 
 Android 用户继续选择原 APK，应用内更新入口保持。
 
